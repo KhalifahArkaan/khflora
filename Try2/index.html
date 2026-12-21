@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KHflora — Jurnal &amp; Edukasi Keanekaragaman Flora Indonesia</title>
+    <link rel="icon" type="image/png" href="LOGOKHFLORA2.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- WordPress-style Top Utility Strip -->
+    <div class="wp-topbar">
+      <div class="container wp-topbar-inner">
+        <span class="wp-topbar-date" id="topbarDate">Senin, 21 Desember 2026</span>
+        <div class="wp-topbar-links">
+          <a href="#daftar-pustaka">7 Jurnal PDF</a>
+          <span aria-hidden="true">·</span>
+          <a href="#kuis">Kuis Interaktif</a>
+          <span aria-hidden="true">·</span>
+          <a href="#komentar">Komentar</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- WordPress-style Masthead Header -->
+    <header class="site-header">
+      <div class="container masthead">
+        <a href="#beranda" class="site-branding">
+          <img src="LOGOKHFLORA2.png" alt="Logo KHflora" class="site-logo" />
+          <div class="site-title-group">
+            <span class="site-title">KHflora</span>
+            <span class="site-description">Portal Edukasi &amp; Kajian Keanekaragaman Hayati Flora</span>
+          </div>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="navLinks"
+          aria-label="Buka menu navigasi"
+        >
+          ☰ Menu
+        </button>
+      </div>
+
+      <!-- Primary Navigation Bar -->
+      <div class="primary-nav-wrap">
+        <div class="container primary-nav-inner">
+          <nav class="primary-nav" id="navLinks" aria-label="Navigasi utama">
+            <a href="#beranda" class="active">Beranda</a>
+            <a href="#apa-itu-flora">Pengertian</a>
+            <a href="#jenis-flora">Klasifikasi</a>
+            <a href="#persebaran">Persebaran</a>
+            <a href="#konservasi">Konservasi</a>
+            <a href="#kuis">Kuis</a>
+            <a href="#daftar-pustaka">Daftar Pustaka</a>
+          </nav>
+
+          <form class="header-search" id="headerSearchForm" role="search">
+            <input
+              type="search"
+              id="headerSearchInput"
+              placeholder="Cari materi..."
+              aria-label="Cari materi flora"
+            />
+            <button type="submit" aria-label="Cari">Cari</button>
+          </form>
+        </div>
+      </div>
+    </header>
+
+    <!-- Breadcrumb Bar -->
+    <div class="breadcrumb-bar" id="beranda">
+      <div class="container breadcrumb-inner">
+        <nav aria-label="Breadcrumb" class="breadcrumb">
+          <a href="#beranda">Beranda</a>
+          <span>›</span>
+          <a href="#apa-itu-flora">Biologi &amp; Geografi</a>
+          <span>›</span>
+          <span class="current">Keanekaragaman Hayati Flora di Indonesia</span>
+        </nav>
+        <div class="active-filter-indicator" id="filterStatus" hidden>
+          <span id="filterStatusText"></span>
+          <button type="button" id="clearFilterBtn" class="clear-filter-btn">Reset ×</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Two-Column WordPress Layout -->
+    <div class="container wp-layout">
+      <main class="wp-main">
+        <!-- Featured Article Cover Block -->
+        <article class="wp-post wp-featured-post">
+          <div class="featured-banner">
+            <div class="featured-copy">
+              <div class="post-cats">
+                <a href="#apa-itu-flora" class="cat-pill" data-filter="pengertian">Biologi &amp; Geografi</a>
+                <a href="#daftar-pustaka" class="cat-pill cat-pill-outline">Berbasis 7 Jurnal</a>
+              </div>
+              <h1 class="entry-title">
+                Keanekaragaman Hayati Flora di Indonesia: Pengertian, Jenis, Persebaran &amp; Konservasi
+              </h1>
+              <div class="entry-meta">
+                <span>Oleh <strong>Redaksi KHflora</strong></span>
+                <span aria-hidden="true">•</span>
+                <span>Diperbarui <time datetime="2026-12-21">21 Des 2026</time></span>
+                <span aria-hidden="true">•</span>
+                <span>7 Referensi Ilmiah</span>
+                <span aria-hidden="true">•</span>
+                <span>8 menit baca</span>
+              </div>
+              <p class="featured-excerpt">
+                Kajian ringkas dan terstruktur mengenai pengertian flora, peran ekologis
+                serta ekonominya, klasifikasi tumbuhan, pola persebaran biogeografis di
+                Indonesia, ancaman kepunahan, hingga strategi konservasi berdasarkan
+                literatur jurnal ilmiah.
+              </p>
+              <div class="featured-actions">
+                <a href="#apa-itu-flora" class="wp-btn wp-btn-primary">Mulai Membaca</a>
+                <a href="#kuis" class="wp-btn wp-btn-secondary">Kerjakan Kuis (8 Soal)</a>
+              </div>
+            </div>
+            <div class="featured-media">
+              <img src="LOGOKHFLORA2.png" alt="Ilustrasi Logo KHflora" />
+            </div>
+          </div>
+
+          <!-- WP Columns KPI Strip -->
+          <div class="wp-stats-row" aria-label="Fakta angka flora Indonesia">
+            <div class="wp-stat-col">
+              <strong>1,3%</strong>
+              <span>Luas daratan bumi dengan kekayaan megabiodiversitas</span>
+            </div>
+            <div class="wp-stat-col">
+              <strong>20.000</strong>
+              <span>Spesies tumbuhan berbunga (±25% dunia; 40% endemik)</span>
+            </div>
+            <div class="wp-stat-col">
+              <strong>4.000</strong>
+              <span>Spesies anggrek (Orchidaceae) tercatat di Indonesia</span>
+            </div>
+            <div class="wp-stat-col">
+              <strong>1.260</strong>
+              <span>Spesies tumbuhan yang pasti berkhasiat obat</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Empty search state -->
+        <div class="wp-empty-search" id="emptySearchMsg" hidden>
+          <h3>Tidak ada materi yang cocok</h3>
+          <p>Coba gunakan kata kunci lain seperti <em>Rafflesia</em>, <em>Dikotil</em>, <em>Wallacea</em>, atau <em>Konservasi</em>.</p>
+          <button type="button" class="wp-btn wp-btn-primary" id="emptyResetBtn">Tampilkan Semua Materi</button>
+        </div>
+
+        <!-- POST 1: PENGERTIAN & PERAN -->
+        <article class="wp-post filterable-section" id="apa-itu-flora" data-category="pengertian">
+          <div class="post-header">
+            <div class="post-cats">
+              <span class="cat-pill">Pengertian &amp; Peran</span>
+            </div>
+            <h2 class="section-title">1. Apa Itu Flora &amp; Keanekaragaman Flora?</h2>
+            <div class="entry-meta">
+              <span>Kategori: Pengertian</span>
+              <span aria-hidden="true">•</span>
+              <span>Sumber: Kusmana &amp; Hikmat (2015), Asiandu (2021), Gulo dkk. (2026)</span>
+            </div>
+          </div>
+
+          <blockquote class="wp-quote">
+            <p>
+              Menurut <strong>Kusmana &amp; Hikmat (2015)</strong>, istilah
+              <strong>flora</strong> diartikan sebagai semua jenis tumbuhan yang
+              tumbuh di suatu daerah tertentu. Jika dikaitkan dengan bentuk hidup
+              (<em>life-form</em>/habitus) muncul istilah seperti flora pohon, flora
+              semak belukar, atau flora rumput; sedangkan bila dikaitkan dengan nama
+              tempat muncul istilah seperti <em>Flora Jawa</em> atau <em>Flora Gunung
+              Halimun</em>. Karena kondisi lingkungan yang beragam,
+              <strong>keanekaragaman flora</strong> mencakup tiga tingkatan, yaitu
+              keanekaragaman <strong>jenis (spesies)</strong>, keanekaragaman
+              <strong>genetik</strong>, dan keanekaragaman <strong>habitat atau
+              ekosistem</strong> (Kusmana &amp; Hikmat, 2015; Ningati &amp; Hanik,
+              2025).
+            </p>
+            <cite>— Disarikan dari Kusmana &amp; Hikmat (2015); Ningati &amp; Hanik (2025)</cite>
+          </blockquote>
+
+          <div class="wp-card-grid">
+            <section class="wp-mini-card filterable-card" data-category="pengertian">
+              <span class="mini-badge">Peran Ekosistem &amp; Ekonomi</span>
+              <h3>Penopang Kehidupan di Bumi</h3>
+              <p>
+                Tumbuhan berperan fundamental sebagai <strong>produsen utama</strong>
+                rantai makanan, penghasil oksigen (O₂), <strong>penyerap karbon</strong>
+                (<em>carbon sink</em>), penyimpan air tanah, penahan erosi, penjaga
+                iklim mikro, serta habitat dan sumber pakan satwa (Gulo dkk., 2026;
+                Juliyanti dkk., 2025; Wao &amp; Rendo, 2026). Di bidang manusia, flora
+                menyediakan pangan, bahan bangunan, obat-obatan, pewarna alami,
+                estetika, hingga daya tarik ekowisata (Ningati &amp; Hanik, 2025).
+              </p>
+            </section>
+
+            <section class="wp-mini-card filterable-card" data-category="pengertian">
+              <span class="mini-badge">Ciri &amp; Pengecualian</span>
+              <h3>Autotrof vs. Holoparasit</h3>
+              <p>
+                Sebagian besar flora merupakan organisme berklorofil yang menghasilkan
+                makanan melalui fotosintesis. Namun, terdapat pula pengecualian berupa
+                tumbuhan <strong>holoparasit (endoparasit)</strong> seperti
+                <em>Rafflesia arnoldii</em> yang tumbuh di dalam jaringan inang, tidak
+                memiliki daun dan klorofil, sehingga tidak berfotosintesis dan
+                mengambil nutrisi dari tumbuhan inangnya (Asiandu, 2021).
+              </p>
+            </section>
+
+            <section class="wp-mini-card filterable-card" data-category="pengertian">
+              <span class="mini-badge">Faktor Lingkungan</span>
+              <h3>Interaksi Biotik &amp; Abiotik</h3>
+              <p>
+                Lingkungan hidup tersusun atas komponen biotik dan abiotik yang saling
+                memengaruhi (Ningati &amp; Hanik, 2025). Persebaran dan komposisi flora
+                ditentukan oleh iklim (suhu, curah hujan, pergantian musim), kelembapan
+                udara, intensitas cahaya, topografi, serta tipe dan tingkat keasaman
+                tanah (Juliyanti dkk., 2025; Wao &amp; Rendo, 2026).
+              </p>
+              <p class="card-foot">
+                <strong>Data jurnal:</strong> Tumbuhan paku hutan Kalimantan optimal
+                pada kelembapan 70–90% &amp; cahaya 200–600 lux (Juliyanti dkk., 2025).
+              </p>
+            </section>
+
+            <section class="wp-mini-card filterable-card" data-category="pengertian">
+              <span class="mini-badge">Identifikasi &amp; Edukasi</span>
+              <h3>Mengatasi <em>Plant Blindness</em></h3>
+              <p>
+                Penelitian menunjukkan adanya fenomena <em><strong>plant
+                blindness</strong></em>, yaitu kecenderungan manusia kurang
+                memperhatikan tumbuhan dibanding hewan (Gulo dkk., 2026). Pengamatan
+                langsung di lingkungan sekitar serta kegiatan
+                <strong>identifikasi (determinasi)</strong> morfologi daun, bunga, dan
+                buah—baik memakai kunci determinasi maupun aplikasi seperti PlantNet
+                dan PictureThis—membantu menumbuhkan <em>plant awareness</em>
+                (Syamsiah dkk., 2025; Gulo dkk., 2026).
+              </p>
+            </section>
+          </div>
+
+          <div class="post-footer-nav">
+            <a href="#jenis-flora" class="read-more-link">Lanjut ke Bagian 2: Jenis &amp; Klasifikasi →</a>
+          </div>
+        </article>
+
+        <!-- POST 2: JENIS & KLASIFIKASI -->
+        <article class="wp-post filterable-section" id="jenis-flora" data-category="klasifikasi">
+          <div class="post-header">
+            <div class="post-cats">
+              <span class="cat-pill">Jenis &amp; Klasifikasi</span>
+            </div>
+            <h2 class="section-title">2. Jenis-Jenis &amp; Klasifikasi Flora</h2>
+            <div class="entry-meta">
+              <span>Kategori: Klasifikasi</span>
+              <span aria-hidden="true">•</span>
+              <span>Sumber: Ningati &amp; Hanik (2025), Syamsiah dkk. (2025), Juliyanti dkk. (2025)</span>
+            </div>
+          </div>
+
+          <p class="section-lead">
+            Dalam taksonomi dan ekologi, tumbuhan dikelompokkan berdasarkan kelas
+            ilmiah, perawakan (habitus), fungsi, serta tipe ekosistem tempat tumbuhnya.
+          </p>
+
+          <h3 class="wp-subhead">A. Berdasarkan Kelas Tumbuhan Berbunga &amp; Habitus</h3>
+          <div class="wp-card-grid">
+            <section class="wp-mini-card filterable-card" data-category="klasifikasi">
+              <span class="mini-badge">Dikotil</span>
+              <h3>Kelas Magnoliopsida</h3>
+              <p>
+                Memiliki dua keping biji, sistem akar tunggang bercabang, ruas batang
+                tidak jelas, duduk daun tersebar atau berseling (sering berdaun penumpu),
+                dan tulang daun menyirip atau menjari (Ningati &amp; Hanik, 2025).
+              </p>
+              <p class="card-foot">
+                <strong>Contoh:</strong> <em>Mangifera indica</em> (mangga),
+                <em>Ficus elastica</em> (karet kebo), <em>Ixora coccinea</em> (asoka),
+                dan <em>Begonia balinea</em>.
+              </p>
+            </section>
+
+            <section class="wp-mini-card filterable-card" data-category="klasifikasi">
+              <span class="mini-badge">Monokotil</span>
+              <h3>Kelas Liliopsida</h3>
+              <p>
+                Berakar serabut dengan ruas batang umumnya jelas, daun tunggal bertulang
+                sejajar atau melengkung, serta akar dan pucuk lembaga yang dilindungi
+                koleoriza dan koleoptil (Ningati &amp; Hanik, 2025).
+              </p>
+              <p class="card-foot">
+                <strong>Contoh:</strong> <em>Areca catechu</em> (pinang),
+                <em>Curcuma longa</em> (kunyit), <em>Aloe vera</em> (lidah buaya), dan
+                <em>Canna indica</em> (bunga kana).
+              </p>
+            </section>
+
+            <section class="wp-mini-card filterable-card" data-category="klasifikasi">
+              <span class="mini-badge">Perawakan / <em>Life-Form</em></span>
+              <h3>Herba, Semak, Perdu &amp; Pohon</h3>
+              <p>
+                Secara umum habitus tumbuhan terbagi menjadi <strong>herba</strong>
+                (terna/lunak), <strong>semak</strong>, <strong>perdu</strong>, dan
+                <strong>pohon</strong> (Syamsiah dkk., 2025; Gulo dkk., 2026). Beberapa
+                tumbuhan juga mengembangkan modifikasi organ dan adaptasi khusus,
+                seperti rimpang, umbi batang, umbi akar, atau daun sukulen penyimpan air
+                (xerofit).
+              </p>
+              <p class="card-foot">
+                <strong>Contoh adaptasi:</strong> <em>Aloe vera</em> (xerofit),
+                <em>Curcuma longa</em> (rimpang), dan <em>Colocasia esculenta</em>
+                (umbi batang).
+              </p>
+            </section>
+          </div>
+
+          <h3 class="wp-subhead">B. Berdasarkan Bioma, Tipe Ekosistem &amp; Kelompok Fungsional</h3>
+          <div class="wp-card-grid">
+            <section class="wp-mini-card filterable-card" data-category="klasifikasi">
+              <span class="mini-badge">Bioma Indonesia</span>
+              <h3>4 Bioma Utama</h3>
+              <p>
+                Berdasarkan fisiognomi vegetasi, iklim, ketinggian, dan tanah,
+                Indonesia memiliki <strong>4 bioma</strong> (Hutan Hujan, Hutan Musim,
+                Savana, dan Padang Rumput), <strong>6 subbioma</strong>, serta
+                <strong>29 tipe ekosistem</strong> termasuk hutan rawa, hutan gambut,
+                dan hutan payau/mangrove (Kusmana &amp; Hikmat, 2015).
+              </p>
+              <p class="card-foot">
+                <strong>Contoh:</strong> Mangrove (<em>Rhizophora</em>,
+                <em>Bruguiera</em>, <em>Avicennia</em>) &amp; hutan musim
+                (<em>Tectona grandis</em>).
+              </p>
+            </section>
+
+            <section class="wp-mini-card filterable-card" data-category="klasifikasi">
+              <span class="mini-badge">Hutan Tropis Kalimantan</span>
+              <h3>Kanopi &amp; Tumbuhan Bawah</h3>
+              <p>
+                Ekosistem hutan Kalimantan (primer, sekunder, rawa gelam, gambut,
+                kerangas, dan arboretum) didominasi kanopi famili
+                <strong>Dipterocarpaceae</strong>, Lauraceae, Myrtaceae, dan Moraceae.
+                Keberadaan Dipterocarpaceae menjadi indikator kesehatan hutan karena
+                sensitif terhadap gangguan manusia (Juliyanti dkk., 2025).
+              </p>
+              <p class="card-foot">
+                <strong>Contoh:</strong> Ulin (<em>Eusideroxylon zwageri</em>), ramin
+                (<em>Gonystylus bancanus</em>), dan <em>Shorea leprosula</em>.
+              </p>
+            </section>
+
+            <section class="wp-mini-card filterable-card" data-category="klasifikasi">
+              <span class="mini-badge">Paku &amp; Epifit / Liana</span>
+              <h3>Pteridophyta &amp; Tumbuhan Menempel</h3>
+              <p>
+                Tumbuhan bawah mencakup herba, liana (merambat), dan paku-pakuan
+                (Pteridophyta) yang bersifat epifit maupun terestrial. Indonesia
+                memiliki lebih dari <strong>4.000 spesies paku-pakuan</strong>, dengan
+                kekayaan tertinggi di Papua (±2.000 spesies) dan Kalimantan (±1.000
+                spesies) (Kusmana &amp; Hikmat, 2015; Juliyanti dkk., 2025).
+              </p>
+              <p class="card-foot">
+                <strong>Contoh famili paku Kalsel:</strong> Pteridaceae dan
+                Thelypteridaceae (16 spesies dari 8 famili).
+              </p>
+            </section>
+
+            <section class="wp-mini-card filterable-card" data-category="klasifikasi">
+              <span class="mini-badge">Tanaman Hias</span>
+              <h3>Tanaman Hias Bunga &amp; Daun</h3>
+              <p>
+                Tanaman hias dibagi menjadi <strong>tanaman hias bunga</strong>
+                (keindahan bentuk, warna, dan aroma bunga) serta <strong>tanaman hias
+                daun</strong> (keunikan bentuk dan warna daun). Selain memperindah
+                ruang, tanaman hias menyegarkan udara dan dapat berfungsi sebagai
+                pewarna alami atau bahan obat (Ningati &amp; Hanik, 2025).
+              </p>
+              <p class="card-foot">
+                <strong>Contoh:</strong> Mawar, anggrek, asoka, <em>Aglaonema</em>,
+                <em>Caladium bicolor</em>, dan <em>Anthurium crystallinum</em>.
+              </p>
+            </section>
+
+            <section class="wp-mini-card filterable-card" data-category="klasifikasi">
+              <span class="mini-badge">Tumbuhan Obat &amp; Biofarmaka</span>
+              <h3>Flora Berkhasiat Obat</h3>
+              <p>
+                Tercatat sekitar <strong>1.260 spesies</strong> tumbuhan Indonesia
+                berkhasiat obat (±42% berada di hutan hujan tropika dataran rendah)
+                (Kusmana &amp; Hikmat, 2015). Studi di Kalimantan mendata 49 spesies
+                obat yang mengandung senyawa fitokimia seperti <strong>flavonoid,
+                alkaloid, saponin, dan tanin</strong> (Juliyanti dkk., 2025).
+              </p>
+              <p class="card-foot">
+                <strong>Contoh:</strong> Pasak bumi (<em>Eurycoma longifolia</em>),
+                pulai (<em>Alstonia scholaris</em>), dan kunyit (<em>Curcuma longa</em>).
+              </p>
+            </section>
+
+            <section class="wp-mini-card filterable-card" data-category="klasifikasi">
+              <span class="mini-badge">Studi Inventarisasi Lokal</span>
+              <h3>Flora Kampus &amp; Taman Wisata</h3>
+              <p>
+                Berbagai jurnal lokal mencatat tingginya variasi flora binaan dan liar
+                sebagai sumber belajar botani di Indonesia, mulai dari kawasan kampus
+                hingga objek agrowisata (Syamsiah dkk., 2025; Gulo dkk., 2026;
+                Ningati &amp; Hanik, 2025).
+              </p>
+              <p class="card-foot">
+                <strong>Temuan:</strong> FMIPA-UNM Makassar (44 spesies, 25 famili,
+                dominan Araceae), Universitas Nias Sumut (14 spesies bernama lokal
+                Nias), &amp; The Blooms Garden Bali (22 spesies bunga hias, 14 famili).
+              </p>
+            </section>
+          </div>
+
+          <div class="post-footer-nav">
+            <a href="#apa-itu-flora" class="read-more-link">← Sebelumnya: Pengertian</a>
+            <a href="#persebaran" class="read-more-link">Lanjut ke Bagian 3: Persebaran →</a>
+          </div>
+        </article>
+
+        <!-- POST 3: PERSEBARAN FLORA DI INDONESIA -->
+        <article class="wp-post filterable-section" id="persebaran" data-category="persebaran">
+          <div class="post-header">
+            <div class="post-cats">
+              <span class="cat-pill">Persebaran Indonesia</span>
+            </div>
+            <h2 class="section-title">3. Persebaran Flora di Indonesia</h2>
+            <div class="entry-meta">
+              <span>Kategori: Persebaran</span>
+              <span aria-hidden="true">•</span>
+              <span>Sumber: Kusmana &amp; Hikmat (2015), Juliyanti dkk. (2025), Wao &amp; Rendo (2026)</span>
+            </div>
+          </div>
+
+          <p class="section-lead">
+            Indonesia termasuk kawasan biogeografi <strong>Malesiana</strong> dan
+            menjadi <strong>Pusat Vavilov</strong> bagi sebaran genetik pisang,
+            pala, cengkeh, durian, dan rambutan (Kusmana &amp; Hikmat, 2015;
+            Juliyanti dkk., 2025).
+          </p>
+
+          <div class="wp-callout">
+            <p>
+              Pembagian persebaran flora di Indonesia berpangkal dari sejarah zaman es
+              ketika <strong>Dataran Sunda</strong> menyatu dengan Benua Asia dan
+              <strong>Dataran Sahul</strong> menyatu dengan Benua Australia. Saat muka
+              air laut naik di akhir zaman es, pulau-pulau terpisah dan membentuk zona
+              transisi yang dipisahkan secara biogeografis oleh <strong>Garis
+              Wallace</strong> (Selat Lombok–Selat Makassar) dan <strong>Garis
+              Weber</strong> (Kusmana &amp; Hikmat, 2015).
+            </p>
+          </div>
+
+          <div class="wp-card-grid wp-card-grid-3">
+            <section class="wp-mini-card filterable-card" data-category="persebaran">
+              <span class="mini-badge">Dataran Sunda</span>
+              <h3>Flora Asiatis</h3>
+              <p>
+                Meliputi Jawa, Sumatera, Kalimantan, dan Bali di bawah pengaruh Benua
+                Asia. Didominasi tumbuhan berhabitus pohon suku
+                <strong>Dipterocarpaceae</strong>, termasuk lebih dari 400 spesies
+                meranti (±70% dunia) dan keanekaragaman palem tertinggi di dunia
+                (Kusmana &amp; Hikmat, 2015).
+              </p>
+              <p class="card-foot">
+                <strong>Contoh:</strong> Meranti (<em>Shorea</em> spp.), ulin, ramin,
+                dan <em>Rafflesia arnoldii</em>.
+              </p>
+            </section>
+
+            <section class="wp-mini-card filterable-card" data-category="persebaran">
+              <span class="mini-badge">Daerah Wallacea</span>
+              <h3>Flora Peralihan</h3>
+              <p>
+                Meliputi Sulawesi, Maluku, dan Nusa Tenggara yang dipengaruhi Asia
+                sekaligus Australia. Didominasi suku <strong>Araucariaceae, Myrtaceae,
+                dan Verbenaceae</strong> dengan tingkat endemisitas tinggi akibat
+                isolasi geografis (Kusmana &amp; Hikmat, 2015; Wao &amp; Rendo, 2026).
+              </p>
+              <p class="card-foot">
+                <strong>TN Kelimutu (Flores):</strong> <em>Begonia kelimutuensis</em>
+                &amp; <em>Rhododendron renschianum</em> (hijau saat hujan Des–Mar,
+                gugur saat kemarau).
+              </p>
+            </section>
+
+            <section class="wp-mini-card filterable-card" data-category="persebaran">
+              <span class="mini-badge">Dataran Sahul</span>
+              <h3>Flora Australis</h3>
+              <p>
+                Meliputi Papua dan pulau-pulau kecil sekitarnya di bawah pengaruh
+                Benua Australia. Didominasi tumbuhan berhabitus pohon suku
+                <strong>Araucariaceae dan Myrtaceae</strong> serta memiliki kekayaan
+                dan endemisme tumbuhan tertinggi di Indonesia (Kusmana &amp; Hikmat,
+                2015).
+              </p>
+              <p class="card-foot">
+                <strong>Data Papua:</strong> 1.030 spesies dalam perbandingan regional
+                dengan tingkat endemisme <strong>55%</strong>.
+              </p>
+            </section>
+          </div>
+
+          <figure class="wp-table-block">
+            <figcaption>
+              <strong>Tabel 1.</strong> Kekayaan &amp; Endemisme 7 Wilayah Biogeografi
+              Indonesia <span>(Sumber: FAO/MacKinnon, 1981 dalam Kusmana &amp; Hikmat, 2015)</span>
+            </figcaption>
+            <div class="table-scroll">
+              <table class="wp-table">
+                <thead>
+                  <tr>
+                    <th>Wilayah</th>
+                    <th>Kekayaan Spesies</th>
+                    <th>Endemik (%)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Irian Jaya (Papua)</td>
+                    <td><strong>1.030</strong></td>
+                    <td><strong>55%</strong></td>
+                  </tr>
+                  <tr>
+                    <td>Kalimantan</td>
+                    <td>900</td>
+                    <td>33%</td>
+                  </tr>
+                  <tr>
+                    <td>Sumatera</td>
+                    <td>820</td>
+                    <td>11%</td>
+                  </tr>
+                  <tr>
+                    <td>Jawa</td>
+                    <td>630</td>
+                    <td>5%</td>
+                  </tr>
+                  <tr>
+                    <td>Sulawesi</td>
+                    <td>520</td>
+                    <td>7%</td>
+                  </tr>
+                  <tr>
+                    <td>Maluku</td>
+                    <td>380</td>
+                    <td>6%</td>
+                  </tr>
+                  <tr>
+                    <td>Sunda Kecil (Nusa Tenggara)</td>
+                    <td>150</td>
+                    <td>3%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </figure>
+
+          <figure class="wp-table-block">
+            <figcaption>
+              <strong>Tabel 2.</strong> Zonasi Ketinggian Flora Pegunungan Malesia
+              <span>(Sumber: van Steenis, 1972 dalam Kusmana &amp; Hikmat, 2015)</span>
+            </figcaption>
+            <div class="table-scroll">
+              <table class="wp-table">
+                <thead>
+                  <tr>
+                    <th>Zona</th>
+                    <th>Elevasi (mdpl)</th>
+                    <th>Karakter Flora</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Laut (Litoral)</td>
+                    <td>-5 s.d. 1</td>
+                    <td>Lamun dan alga</td>
+                  </tr>
+                  <tr>
+                    <td>Panas</td>
+                    <td>-1 s.d. 1.000</td>
+                    <td>Mangrove, pantai, pamah, dan bukit</td>
+                  </tr>
+                  <tr>
+                    <td>Subpegunungan</td>
+                    <td>1.000 s.d. 1.500</td>
+                    <td>Hutan tertutup berbatang tinggi, miskin lumut</td>
+                  </tr>
+                  <tr>
+                    <td>Pegunungan</td>
+                    <td>1.600 s.d. 3.300</td>
+                    <td>Hutan tertutup tinggi; makin tinggi makin berlumut</td>
+                  </tr>
+                  <tr>
+                    <td>Subalpin</td>
+                    <td>3.400 s.d. 4.000</td>
+                    <td>Batas hutan, semak rendah, rumput, konifera</td>
+                  </tr>
+                  <tr>
+                    <td>Alpin</td>
+                    <td>4.100 s.d. 4.500</td>
+                    <td>Gurun batu, lumut, lumut kerak, rumput &amp; teki</td>
+                  </tr>
+                  <tr>
+                    <td>Salju (Nival)</td>
+                    <td>4.600 s.d. 5.000</td>
+                    <td>Salju abadi</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </figure>
+
+          <div class="post-footer-nav">
+            <a href="#jenis-flora" class="read-more-link">← Sebelumnya: Klasifikasi</a>
+            <a href="#konservasi" class="read-more-link">Lanjut ke Bagian 4: Konservasi →</a>
+          </div>
+        </article>
+
+        <!-- POST 4: ANCAMAN, STUDI KASUS & KONSERVASI -->
+        <article class="wp-post filterable-section" id="konservasi" data-category="konservasi">
+          <div class="post-header">
+            <div class="post-cats">
+              <span class="cat-pill">Konservasi</span>
+            </div>
+            <h2 class="section-title">4. Ancaman, Studi Kasus Endemik &amp; Konservasi Flora</h2>
+            <div class="entry-meta">
+              <span>Kategori: Konservasi</span>
+              <span aria-hidden="true">•</span>
+              <span>Sumber: Asiandu (2021), Kusmana &amp; Hikmat (2015), Juliyanti dkk. (2025), Wao &amp; Rendo (2026)</span>
+            </div>
+          </div>
+
+          <p class="section-lead">
+            Kekayaan flora Indonesia menghadapi tekanan berat sehingga memerlukan
+            perlindungan hukum, konservasi <em>in-situ</em> dan <em>ex-situ</em>,
+            serta partisipasi masyarakat.
+          </p>
+
+          <div class="wp-card-grid wp-card-grid-3">
+            <section class="wp-mini-card filterable-card" data-category="konservasi">
+              <span class="mini-badge">Ancaman &amp; Kelangkaan</span>
+              <h3>Tekanan terhadap Flora</h3>
+              <p>
+                Ancaman utama meliputi deforestasi, penebangan liar, fragmentasi dan
+                konversi hutan menjadi perkebunan monokultur, aktivitas tambang,
+                kebakaran hutan berulang, urbanisasi, polusi, serta perubahan iklim
+                global (Kusmana &amp; Hikmat, 2015; Asiandu, 2021; Juliyanti dkk.,
+                2025).
+              </p>
+              <p class="card-foot">
+                <strong>Statistik:</strong> ±240 spesies langka, 44 tumbuhan obat
+                langka, ±36 kayu terancam punah, 3 anggrek endemik Jawa diduga punah,
+                &amp; ≥58 spesies (6 famili) dilindungi PP RI No. 7 Tahun 1999.
+              </p>
+            </section>
+
+            <section class="wp-mini-card filterable-card" data-category="konservasi">
+              <span class="mini-badge">Studi Kasus Endemik</span>
+              <h3><em>Rafflesia arnoldii</em> (<em>Endangered</em>)</h3>
+              <p>
+                Bunga tunggal terbesar di dunia (diameter hingga <strong>107 cm</strong>,
+                berat hingga <strong>7 kg</strong>) yang endemik di Sumatera, khususnya
+                Bengkulu. Bersifat <strong>holoparasit</strong> pada liana inang
+                <em>Tetrastigma</em> spp., mekar hanya 4–7 hari, serta uniseksual
+                berumah dua yang dibantu penyerbukan lalat (Asiandu, 2021).
+              </p>
+              <p class="card-foot">
+                <strong>Mikrohabitat:</strong> Suhu 25–29 °C, kelembapan 95%, pH tanah
+                ~5,5, elevasi 480–558 mdpl, ~7 m dari sumber air.
+              </p>
+            </section>
+
+            <section class="wp-mini-card filterable-card" data-category="konservasi">
+              <span class="mini-badge">In-Situ &amp; Ex-Situ</span>
+              <h3>Strategi Pelestarian</h3>
+              <p>
+                Sesuai UU No. 5 Tahun 1990, konservasi dilakukan secara berkelanjutan.
+                Strategi <strong><em>in-situ</em></strong> melindungi flora di habitat
+                aslinya seperti TN Kerinci Seblat, TN Bukit Barisan Selatan, dan TN
+                Kelimutu (zonasi inti, rimba, pemanfaatan, rehabilitasi). Strategi
+                <strong><em>ex-situ</em></strong> mencakup kebun raya, bank plasma
+                nutfah, kultur jaringan, dan arboretum (Asiandu, 2021; Wao &amp; Rendo,
+                2026).
+              </p>
+              <p class="card-foot">
+                <strong>Contoh aktif:</strong> Arboretum Tabang Kaltim (210 jenis
+                pohon/47 famili), Arboretum PT Asmin Bara Bronang Kalteng (93 jenis/29
+                famili), ekowisata, &amp; edukasi masyarakat.
+              </p>
+            </section>
+          </div>
+
+          <div class="wp-callout">
+            <p>
+              <strong>Tiga alasan fundamental konservasi biodiversitas</strong>
+              (Wuisang, 2015 dalam Asiandu, 2021): (1) setiap makhluk hidup memiliki
+              hak yang sama untuk hidup sesuai Piagam PBB, (2) menjaga keseimbangan
+              kehidupan penopang manusia, dan (3) mempertahankan nilai ekonomi,
+              ilmiah, serta kultural-historis yang tinggi.
+            </p>
+          </div>
+
+          <!-- Classic WordPress Post Tags -->
+          <div class="post-tags-bar">
+            <span class="tags-label">Tag:</span>
+            <button type="button" class="wp-tag" data-search="flora">Flora</button>
+            <button type="button" class="wp-tag" data-search="megabiodiversitas">Megabiodiversitas</button>
+            <button type="button" class="wp-tag" data-search="Malesiana">Malesiana</button>
+            <button type="button" class="wp-tag" data-search="Wallacea">Wallacea</button>
+            <button type="button" class="wp-tag" data-search="Rafflesia">Rafflesia arnoldii</button>
+            <button type="button" class="wp-tag" data-search="Dipterocarpaceae">Dipterocarpaceae</button>
+            <button type="button" class="wp-tag" data-search="konservasi">Konservasi</button>
+            <button type="button" class="wp-tag" data-search="plant blindness">Plant Blindness</button>
+          </div>
+
+          <div class="post-footer-nav">
+            <a href="#persebaran" class="read-more-link">← Sebelumnya: Persebaran</a>
+            <a href="#kuis" class="read-more-link">Lanjut ke Kuis Interaktif →</a>
+          </div>
+        </article>
+
+        <!-- POST 5: KUIS INTERAKTIF -->
+        <article class="wp-post filterable-section" id="kuis" data-category="kuis">
+          <div class="post-header">
+            <div class="post-cats">
+              <span class="cat-pill">Kuis Interaktif</span>
+            </div>
+            <h2 class="section-title">5. Kuis Interaktif Materi Flora</h2>
+            <div class="entry-meta">
+              <span>8 Pertanyaan Pilihan Ganda</span>
+              <span aria-hidden="true">•</span>
+              <span>Dilengkapi Pembahasan Jurnal</span>
+            </div>
+          </div>
+          <p class="section-lead">
+            Uji pemahamanmu melalui 8 pertanyaan singkat yang disusun langsung dari
+            materi 7 jurnal ilmiah di halaman ini.
+          </p>
+          <div class="quiz-box" id="quizBox"></div>
+        </article>
+
+        <!-- POST 6: DAFTAR PUSTAKA -->
+        <article class="wp-post filterable-section" id="daftar-pustaka" data-category="pustaka">
+          <div class="post-header">
+            <div class="post-cats">
+              <span class="cat-pill">Daftar Pustaka</span>
+            </div>
+            <h2 class="section-title">6. Daftar Pustaka</h2>
+            <div class="entry-meta">
+              <span>Format APA Edisi ke-7</span>
+              <span aria-hidden="true">•</span>
+              <span>7 File PDF Tersedia Lokal</span>
+            </div>
+          </div>
+          <p class="section-lead">
+            Disusun secara alfabetis dari seluruh file PDF jurnal referensi yang berada
+            di folder proyek. Klik tombol <strong>Buka PDF Jurnal</strong> untuk
+            membaca dokumen asli.
+          </p>
+
+          <ol class="bibliography-list">
+            <li class="bib-item filterable-card" data-category="pustaka">
+              <p>
+                Asiandu, A. P. (2021). Biological aspects and conservation of
+                <em>Rafflesia arnoldii</em>: Indonesian endemic plant conservation.
+                <em>Konservasi Hayati</em>, <em>17</em>(2), 49–55. p-ISSN 0216-9487;
+                e-ISSN 2722-1113.
+                <a
+                  href="https://ejournal.unib.ac.id/index.php/hayati/"
+                  target="_blank"
+                  rel="noopener"
+                  >https://ejournal.unib.ac.id/index.php/hayati/</a
+                >
+              </p>
+              <a
+                class="pdf-chip"
+                href="14387-Article%20Text-42493-48736-10-20211030.pdf"
+                target="_blank"
+                rel="noopener"
+                >📄 Buka PDF Jurnal</a
+              >
+            </li>
+
+            <li class="bib-item filterable-card" data-category="pustaka">
+              <p>
+                Gulo, H., Zebua, N., &amp; Zebua, E. N. K. (2026). Diversitas flora
+                kampus sebagai sumber belajar struktur dan perkembangan tumbuhan:
+                Inventarisasi di Universitas Nias.
+                <em>BIOSFER, J.Bio. &amp; Pend.Bio.</em>, <em>11</em>(1), 9–20.
+                ISSN 2549-0486.
+              </p>
+              <a
+                class="pdf-chip"
+                href="2.%2B9-20%2BGulo.pdf"
+                target="_blank"
+                rel="noopener"
+                >📄 Buka PDF Jurnal</a
+              >
+            </li>
+
+            <li class="bib-item filterable-card" data-category="pustaka">
+              <p>
+                Juliyanti, Taqiyaturrohmah, &amp; Ramadhani, S. N. (2025). Tinjauan
+                literatur: Keanekaragaman jenis flora pada berbagai ekosistem hutan
+                tropis di Pulau Kalimantan.
+                <em>BiosciED: Journal of Biological Science and Education</em>,
+                <em>6</em>(2), 66–73. p-ISSN 2746-9786; e-ISSN 2775-6777.
+                <a
+                  href="https://doi.org/10.37304/bed.v6i2.23412"
+                  target="_blank"
+                  rel="noopener"
+                  >https://doi.org/10.37304/bed.v6i2.23412</a
+                >
+              </p>
+              <a
+                class="pdf-chip"
+                href="pp66-73ID23412.pdf"
+                target="_blank"
+                rel="noopener"
+                >📄 Buka PDF Jurnal</a
+              >
+            </li>
+
+            <li class="bib-item filterable-card" data-category="pustaka">
+              <p>
+                Kusmana, C., &amp; Hikmat, A. (2015). Keanekaragaman hayati flora di
+                Indonesia.
+                <em>Jurnal Pengelolaan Sumberdaya Alam dan Lingkungan (JPSL)</em>,
+                <em>5</em>(2), 187–198. e-ISSN 2460-5824.
+                <a
+                  href="https://doi.org/10.19081/jpsl.5.2.187"
+                  target="_blank"
+                  rel="noopener"
+                  >https://doi.org/10.19081/jpsl.5.2.187</a
+                >
+              </p>
+              <a
+                class="pdf-chip"
+                href="124534-ID-keanekaragaman-hayati-flora-di-indonesia.pdf"
+                target="_blank"
+                rel="noopener"
+                >📄 Buka PDF Jurnal</a
+              >
+            </li>
+
+            <li class="bib-item filterable-card" data-category="pustaka">
+              <p>
+                Ningati, R. K., &amp; Hanik, N. R. (2025). Identification of
+                ornamental flower plants in The Blooms Garden Bali as a learning
+                resource for high school biology.
+                <em>Jurnal Biologi Tropis</em>, <em>25</em>(1), 402–415.
+                <a
+                  href="https://doi.org/10.29303/jbt.v25i1.8508"
+                  target="_blank"
+                  rel="noopener"
+                  >https://doi.org/10.29303/jbt.v25i1.8508</a
+                >
+              </p>
+              <a
+                class="pdf-chip"
+                href="4.%2BRachma%2C%2B250203_Publish.pdf"
+                target="_blank"
+                rel="noopener"
+                >📄 Buka PDF Jurnal</a
+              >
+            </li>
+
+            <li class="bib-item filterable-card" data-category="pustaka">
+              <p>
+                Syamsiah, Arsal, A. F., &amp; Karim, H. (2025). Identifikasi spesies
+                tumbuhan sebagai sumber belajar botani pada Fakultas MIPA-UNM.
+                <em>Jurnal Biology Science &amp; Education (Biologi Sel)</em>,
+                <em>14</em>(2), 187–192. ISSN 2252-858X; e-ISSN 2541-1225.
+              </p>
+              <a
+                class="pdf-chip"
+                href="19.%2BSYAMSIAH%2B187-192.pdf"
+                target="_blank"
+                rel="noopener"
+                >📄 Buka PDF Jurnal</a
+              >
+            </li>
+
+            <li class="bib-item filterable-card" data-category="pustaka">
+              <p>
+                Wao, Y. P., &amp; Rendo, D. (2026). Keanekaragaman fauna endemik di
+                Taman Nasional Kelimutu Kabupaten Ende.
+                <em>Journal BIOnatural</em>, <em>13</em>(2), 19–27. p-ISSN 2355-3790;
+                e-ISSN 2579-464X.
+                <a
+                  href="https://ejournal.uncm.ac.id/index.php/bio"
+                  target="_blank"
+                  rel="noopener"
+                  >https://ejournal.uncm.ac.id/index.php/bio</a
+                >
+              </p>
+              <span class="bib-note"
+                >Catatan: Fokus utama artikel adalah fauna endemik; dirujuk untuk
+                konteks zona Wallacea, contoh flora endemik TN Kelimutu, pengaruh
+                iklim/musim terhadap vegetasi, strata tajuk hutan, dan konservasi
+                berbasis kearifan lokal.</span
+              >
+              <a
+                class="pdf-chip"
+                href="Yosephina%2BPayu%2BWao1%2B%2C%2BDonatus%2BRendo2%2B(Hal%2B19-27).pdf"
+                target="_blank"
+                rel="noopener"
+                >📄 Buka PDF Jurnal</a
+              >
+            </li>
+          </ol>
+        </article>
+
+        <!-- WordPress-style Author Bio Box -->
+        <section class="wp-post author-box" aria-label="Tentang Redaksi">
+          <img src="LOGOKHFLORA2.png" alt="Avatar KHflora" class="author-avatar" />
+          <div class="author-info">
+            <span class="author-label">TENTANG PENERBIT</span>
+            <h3>Redaksi Edukasi KHflora</h3>
+            <p>
+              KHflora merangkum materi pengenalan keanekaragaman hayati flora Indonesia
+              dari 7 artikel jurnal terbitan 2015–2026 agar mudah dibaca oleh pelajar,
+              mahasiswa, dan masyarakat umum.
+            </p>
+          </div>
+        </section>
+
+        <!-- WordPress-style Comments Section (saved in localStorage) -->
+        <section class="wp-post comments-box" id="komentar">
+          <h2 class="comments-title">Komentar &amp; Diskusi (<span id="commentCount">0</span>)</h2>
+          <div id="commentList" class="comment-list"></div>
+
+          <form class="comment-form" id="commentForm">
+            <h3>Tinggalkan Komentar</h3>
+            <p class="comment-notes">Komentar disimpan sementara di browser kamu (localStorage) sebagai simulasi blog WordPress.</p>
+            <div class="form-row">
+              <label for="commentAuthor">Nama *</label>
+              <input type="text" id="commentAuthor" required placeholder="Masukkan nama kamu" />
+            </div>
+            <div class="form-row">
+              <label for="commentBody">Komentar *</label>
+              <textarea id="commentBody" rows="4" required placeholder="Tulis pertanyaan atau tanggapan mengenai materi flora..."></textarea>
+            </div>
+            <button type="submit" class="wp-btn wp-btn-primary">Kirim Komentar</button>
+          </form>
+        </section>
+      </main>
+
+      <!-- CLASSIC WORDPRESS SIDEBAR -->
+      <aside class="wp-sidebar" aria-label="Sidebar widget">
+        <!-- Widget 1: Search -->
+        <div class="wp-widget">
+          <h3 class="widget-title">Cari Materi</h3>
+          <form class="sidebar-search" id="sidebarSearchForm" role="search">
+            <input
+              type="search"
+              id="sidebarSearchInput"
+              placeholder="Ketik kata kunci..."
+              aria-label="Cari materi di sidebar"
+            />
+            <button type="submit" class="wp-btn wp-btn-primary">Cari</button>
+          </form>
+        </div>
+
+        <!-- Widget 2: Categories -->
+        <div class="wp-widget">
+          <h3 class="widget-title">Kategori</h3>
+          <ul class="cat-list">
+            <li>
+              <button type="button" class="cat-filter-btn active" data-filter="all">
+                <span>Semua Materi</span>
+                <span class="cat-count">6</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="cat-filter-btn" data-filter="pengertian">
+                <span>Pengertian &amp; Peran</span>
+                <span class="cat-count">4</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="cat-filter-btn" data-filter="klasifikasi">
+                <span>Jenis &amp; Klasifikasi</span>
+                <span class="cat-count">6</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="cat-filter-btn" data-filter="persebaran">
+                <span>Persebaran Indonesia</span>
+                <span class="cat-count">3</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="cat-filter-btn" data-filter="konservasi">
+                <span>Konservasi &amp; Ancaman</span>
+                <span class="cat-count">3</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="cat-filter-btn" data-filter="kuis">
+                <span>Kuis Interaktif</span>
+                <span class="cat-count">8</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="cat-filter-btn" data-filter="pustaka">
+                <span>Daftar Pustaka</span>
+                <span class="cat-count">7</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Widget 3: Recent Posts / Daftar Isi -->
+        <div class="wp-widget">
+          <h3 class="widget-title">Daftar Isi Artikel</h3>
+          <ul class="recent-posts">
+            <li>
+              <a href="#apa-itu-flora">1. Apa Itu Flora &amp; Keanekaragaman Flora?</a>
+              <small>Pengertian &amp; Peran Ekologis</small>
+            </li>
+            <li>
+              <a href="#jenis-flora">2. Jenis-Jenis &amp; Klasifikasi Flora</a>
+              <small>Dikotil, Monokotil, Bioma &amp; Habitus</small>
+            </li>
+            <li>
+              <a href="#persebaran">3. Persebaran Flora di Indonesia</a>
+              <small>Asiatis, Wallacea, Australis &amp; Tabel</small>
+            </li>
+            <li>
+              <a href="#konservasi">4. Ancaman, Studi Kasus &amp; Konservasi</a>
+              <small>Rafflesia arnoldii, In-Situ &amp; Ex-Situ</small>
+            </li>
+            <li>
+              <a href="#kuis">5. Kuis Interaktif Materi Flora</a>
+              <small>8 Soal Evaluasi + Pembahasan</small>
+            </li>
+            <li>
+              <a href="#daftar-pustaka">6. Daftar Pustaka (APA 7)</a>
+              <small>7 Jurnal Ilmiah (2015–2026)</small>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Widget 4: Archive PDFs -->
+        <div class="wp-widget">
+          <h3 class="widget-title">Arsip Jurnal (PDF)</h3>
+          <ul class="archive-list">
+            <li><a href="14387-Article%20Text-42493-48736-10-20211030.pdf" target="_blank" rel="noopener">Asiandu (2021) — Rafflesia</a></li>
+            <li><a href="2.%2B9-20%2BGulo.pdf" target="_blank" rel="noopener">Gulo dkk. (2026) — Univ. Nias</a></li>
+            <li><a href="pp66-73ID23412.pdf" target="_blank" rel="noopener">Juliyanti dkk. (2025) — Kalimantan</a></li>
+            <li><a href="124534-ID-keanekaragaman-hayati-flora-di-indonesia.pdf" target="_blank" rel="noopener">Kusmana &amp; Hikmat (2015)</a></li>
+            <li><a href="4.%2BRachma%2C%2B250203_Publish.pdf" target="_blank" rel="noopener">Ningati &amp; Hanik (2025) — Bali</a></li>
+            <li><a href="19.%2BSYAMSIAH%2B187-192.pdf" target="_blank" rel="noopener">Syamsiah dkk. (2025) — UNM</a></li>
+            <li><a href="Yosephina%2BPayu%2BWao1%2B%2C%2BDonatus%2BRendo2%2B(Hal%2B19-27).pdf" target="_blank" rel="noopener">Wao &amp; Rendo (2026) — Kelimutu</a></li>
+          </ul>
+        </div>
+
+        <!-- Widget 5: Tag Cloud -->
+        <div class="wp-widget">
+          <h3 class="widget-title">Tag Populer</h3>
+          <div class="tag-cloud">
+            <button type="button" class="wp-tag" data-search="flora">Flora</button>
+            <button type="button" class="wp-tag" data-search="dikotil">Dikotil</button>
+            <button type="button" class="wp-tag" data-search="monokotil">Monokotil</button>
+            <button type="button" class="wp-tag" data-search="Papua">Papua</button>
+            <button type="button" class="wp-tag" data-search="Kalimantan">Kalimantan</button>
+            <button type="button" class="wp-tag" data-search="Rafflesia">Rafflesia</button>
+            <button type="button" class="wp-tag" data-search="Wallacea">Wallacea</button>
+            <button type="button" class="wp-tag" data-search="Kelimutu">Kelimutu</button>
+            <button type="button" class="wp-tag" data-search="arboretum">Arboretum</button>
+            <button type="button" class="wp-tag" data-search="obat">Tumbuhan Obat</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Classic Multi-Column WordPress Footer -->
+    <footer class="site-footer">
+      <div class="container footer-widgets">
+        <div class="footer-col">
+          <h4>Tentang KHflora</h4>
+          <p>
+            Portal edukasi keanekaragaman hayati flora Indonesia yang disusun dari 7
+            jurnal ilmiah nasional, dilengkapi tabel biogeografi, kuis interaktif, dan
+            daftar pustaka berformat APA edisi ke-7.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigasi Cepat</h4>
+          <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#apa-itu-flora">Pengertian &amp; Peran</a></li>
+            <li><a href="#jenis-flora">Jenis &amp; Klasifikasi</a></li>
+            <li><a href="#persebaran">Persebaran Flora</a></li>
+            <li><a href="#konservasi">Konservasi &amp; Ancaman</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Fitur Interaktif</h4>
+          <ul>
+            <li><a href="#kuis">Kuis Evaluasi (8 Soal)</a></li>
+            <li><a href="#daftar-pustaka">Daftar Pustaka &amp; PDF</a></li>
+            <li><a href="#komentar">Komentar &amp; Diskusi</a></li>
+            <li><a href="#beranda">Kembali ke Atas ↑</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Sumber Jurnal</h4>
+          <p class="footer-meta">
+            Mencakup terbitan <em>JPSL</em>, <em>Konservasi Hayati</em>,
+            <em>Jurnal Biologi Tropis</em>, <em>BiosciED</em>, <em>Biologi Sel</em>,
+            <em>BIOSFER</em>, dan <em>Journal BIOnatural</em> (2015–2026).
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <span>© 2026 <strong>KHflora</strong>. Seluruh materi merujuk pada literatur jurnal di halaman Daftar Pustaka.</span>
+          <span>Tema Editorial Bergaya WordPress</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
